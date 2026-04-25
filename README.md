@@ -2,6 +2,8 @@
 
 This project analyzes a dataset of approk 2.3K customers to identify high-value segments and optimize marketing ROI. By performing exploratory data analysis (EDA) and machine learning, I identified the key drivers of customer spending and developed a Propensity Model to predict future campaign acceptance.
 
+### Data Source: [Kaggle](https://www.kaggle.com/datasets/rodsaldanha/arketing-campaign)
+
 ### Tech Stack:
 + Python: Primary language for analysis.
 + Pandas & NumPy: Data cleaning, feature engineering, EDA.
